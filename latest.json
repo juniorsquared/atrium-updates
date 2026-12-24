@@ -1,5 +1,5 @@
 {
-  "version": "1.64.2",
+  "version": "1.65.0",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Music detection: rap back to its best, metal double kicks pulse steadily on the beat"
+  "notes": "Stream mode and stream controls for Stream Deck, Streamer.bot and more"
 }
