@@ -1,5 +1,5 @@
 {
-  "version": "1.65.0",
+  "version": "1.65.1",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Stream mode and stream controls for Stream Deck, Streamer.bot and more"
+  "notes": "Updates always restart the right program file; DeskTrium can take test screenshots itself"
 }
