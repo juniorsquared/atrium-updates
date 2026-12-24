@@ -1,5 +1,5 @@
 {
-  "version": "1.68.0",
+  "version": "1.68.1",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Metal: the room follows the real kick drum - no more guessing during fast double kicks"
+  "notes": "Metal: far fewer false pulses on guitar chugs"
 }
