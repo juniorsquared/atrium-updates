@@ -1,5 +1,5 @@
 {
-  "version": "1.67.0",
+  "version": "1.68.0",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Metal: more kicks caught, and the spirits rumble through double-kick runs"
+  "notes": "Metal: the room follows the real kick drum - no more guessing during fast double kicks"
 }
