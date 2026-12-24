@@ -1,5 +1,5 @@
 {
-  "version": "1.65.6",
+  "version": "1.66.0",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Pictures on the walls go back to exactly where they were when you return to a room"
+  "notes": "The spirits now punch on every kick drum, and more kicks are caught (rap 808s especially)"
 }
