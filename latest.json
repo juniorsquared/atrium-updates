@@ -1,5 +1,5 @@
 {
-  "version": "1.65.4",
+  "version": "1.65.5",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Taskbars stay on top of the room on every monitor"
+  "notes": "Check for updates can't get stuck any more"
 }
