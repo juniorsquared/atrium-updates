@@ -1,5 +1,5 @@
 {
-  "version": "1.64.0",
+  "version": "1.64.1",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Smarter music detection: steady on metal and fast kicks, calmer with talk and music without drums"
+  "notes": "Music detection: steady beat on guitar-heavy metal with double kicks"
 }
