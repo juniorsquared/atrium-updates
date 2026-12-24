@@ -1,5 +1,5 @@
 {
-  "version": "1.63.2",
+  "version": "1.64.0",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Cleaner side shelves: just the glow on the wall"
+  "notes": "Smarter music detection: steady on metal and fast kicks, calmer with talk and music without drums"
 }
