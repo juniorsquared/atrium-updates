@@ -1,5 +1,5 @@
 {
-  "version": "1.63.1",
+  "version": "1.63.2",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Under-the-hood protection"
+  "notes": "Cleaner side shelves: just the glow on the wall"
 }
