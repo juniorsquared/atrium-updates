@@ -1,5 +1,5 @@
 {
-  "version": "1.65.1",
+  "version": "1.65.2",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Updates always restart the right program file; DeskTrium can take test screenshots itself"
+  "notes": "Fixes the stream controls after an update"
 }
