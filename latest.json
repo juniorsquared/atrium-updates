@@ -1,5 +1,5 @@
 {
-  "version": "1.62.0",
+  "version": "1.63.0",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Smooth theater orbits in every room, and Northern Lights in the UFO's party"
+  "notes": "Tidier tray menu, and the open-source notices"
 }
