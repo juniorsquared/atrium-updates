@@ -1,5 +1,5 @@
 {
-  "version": "1.69.0",
+  "version": "1.69.1",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "New in the tray: Record what's playing"
+  "notes": "Recordings are saved at full volume"
 }
