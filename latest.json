@@ -1,5 +1,5 @@
 {
-  "version": "1.68.1",
+  "version": "1.69.0",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Metal: far fewer false pulses on guitar chugs"
+  "notes": "New in the tray: Record what's playing"
 }
