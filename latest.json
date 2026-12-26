@@ -1,5 +1,5 @@
 {
-  "version": "1.69.1",
+  "version": "1.70.0",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Recordings are saved at full volume"
+  "notes": "Heavy music: a trained kick-drum model follows the real kick, with fewer false pulses"
 }
