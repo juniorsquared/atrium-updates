@@ -1,5 +1,5 @@
 {
-  "version": "1.71.0",
+  "version": "1.71.1",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Party forms follow the music's phrases: longer holds, quicker changes in the big moments"
+  "notes": "The taskbar stays reachable with every window on the walls"
 }
