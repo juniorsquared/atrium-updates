@@ -1,5 +1,5 @@
 {
-  "version": "1.70.0",
+  "version": "1.70.1",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Heavy music: a trained kick-drum model follows the real kick, with fewer false pulses"
+  "notes": "Kick model retrained on a sixth song: tighter on heavy music"
 }
