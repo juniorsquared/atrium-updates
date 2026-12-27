@@ -1,5 +1,5 @@
 {
-  "version": "1.70.1",
+  "version": "1.71.0",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Kick model retrained on a sixth song: tighter on heavy music"
+  "notes": "Party forms follow the music's phrases: longer holds, quicker changes in the big moments"
 }
