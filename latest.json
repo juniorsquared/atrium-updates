@@ -1,5 +1,5 @@
 {
-  "version": "1.72.2",
+  "version": "1.72.3",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Uses less graphics memory, and eases off smoothly when another app fills the graphics card"
+  "notes": "Studio: the side walls are dark tech panels now"
 }
