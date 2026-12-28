@@ -1,5 +1,5 @@
 {
-  "version": "1.71.4",
+  "version": "1.72.0",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "UFO room: the stars are round now"
+  "notes": "Smoother: no more stutter when another app fills the graphics card; more party moves in the Loft and Zen"
 }
