@@ -1,5 +1,5 @@
 {
-  "version": "1.72.0",
+  "version": "1.72.1",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Smoother: no more stutter when another app fills the graphics card; more party moves in the Loft and Zen"
+  "notes": "Every room's party has 11 moves now: new forms for the Penthouse gold, the Atlantis heart and the UFO core"
 }
