@@ -1,5 +1,5 @@
 {
-  "version": "1.72.1",
+  "version": "1.72.2",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Every room's party has 11 moves now: new forms for the Penthouse gold, the Atlantis heart and the UFO core"
+  "notes": "Uses less graphics memory, and eases off smoothly when another app fills the graphics card"
 }
