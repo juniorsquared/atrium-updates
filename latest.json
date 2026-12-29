@@ -1,5 +1,5 @@
 {
-  "version": "1.74.6",
+  "version": "1.74.7",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Behind the scenes: a graphics-card timing check for tuning the rooms"
+  "notes": "Smoother Zen Garden, Loft and UFO: the sky is drawn only where you can see it"
 }
