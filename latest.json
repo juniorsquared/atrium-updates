@@ -1,5 +1,5 @@
 {
-  "version": "1.73.5",
+  "version": "1.73.6",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Studio: back to the brushed black metal walls"
+  "notes": "Studio: real light, baked in Blender Cycles"
 }
