@@ -1,5 +1,5 @@
 {
-  "version": "1.73.6",
+  "version": "1.73.7",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Studio: real light, baked in Blender Cycles"
+  "notes": "Studio: the file panel is a smart mirror; click its glass to bring it closer"
 }
