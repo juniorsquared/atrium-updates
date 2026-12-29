@@ -1,5 +1,5 @@
 {
-  "version": "1.74.2",
+  "version": "1.74.3",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Hung windows come back after every update"
+  "notes": "Smoother look-around: a busy graphics card no longer drops the room to 30 fps"
 }
