@@ -1,5 +1,5 @@
 {
-  "version": "1.74.1",
+  "version": "1.74.2",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Light motion (rainbow, colour cycle...) in every room, kept per room; Penthouse table lamp; lighter overcast"
+  "notes": "Hung windows come back after every update"
 }
