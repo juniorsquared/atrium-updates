@@ -1,5 +1,5 @@
 {
-  "version": "1.74.3",
+  "version": "1.74.4",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Smoother look-around: a busy graphics card no longer drops the room to 30 fps"
+  "notes": "Zen Garden: the lights sit in the gaps between the slats again"
 }
