@@ -1,5 +1,5 @@
 {
-  "version": "1.73.8",
+  "version": "1.73.9",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Studio: no grey outline round the smart mirror"
+  "notes": "Smart-mirror file panel in every room; music reacts at once after a volume change"
 }
