@@ -1,5 +1,5 @@
 {
-  "version": "1.74.0",
+  "version": "1.74.1",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Rooms without the light-effect choice keep their own flowing colours (the UFO no longer gets stuck on rainbow)"
+  "notes": "Light motion (rainbow, colour cycle...) in every room, kept per room; Penthouse table lamp; lighter overcast"
 }
