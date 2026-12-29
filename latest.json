@@ -1,5 +1,5 @@
 {
-  "version": "1.74.4",
+  "version": "1.74.5",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Zen Garden: the lights sit in the gaps between the slats again"
+  "notes": "Studio: the floor and ceiling light lines sit right in the corners; no line in the inside corners"
 }
