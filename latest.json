@@ -1,5 +1,5 @@
 {
-  "version": "1.74.7",
+  "version": "1.74.8",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Smoother Zen Garden, Loft and UFO: the sky is drawn only where you can see it"
+  "notes": "Zen Garden and Loft: lighter on the graphics card"
 }
