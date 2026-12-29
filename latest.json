@@ -1,5 +1,5 @@
 {
-  "version": "1.73.9",
+  "version": "1.74.0",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Smart-mirror file panel in every room; music reacts at once after a volume change"
+  "notes": "Rooms without the light-effect choice keep their own flowing colours (the UFO no longer gets stuck on rainbow)"
 }
