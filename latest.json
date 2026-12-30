@@ -1,5 +1,5 @@
 {
-  "version": "1.74.8",
+  "version": "1.74.9",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Zen Garden and Loft: lighter on the graphics card"
+  "notes": "Studio cube: no more flickering where blocks overlap"
 }
