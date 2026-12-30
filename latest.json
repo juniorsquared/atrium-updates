@@ -1,5 +1,5 @@
 {
-  "version": "1.74.9",
+  "version": "1.75.0",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Studio cube: no more flickering where blocks overlap"
+  "notes": "Slimmer floating app shelves in every room"
 }
