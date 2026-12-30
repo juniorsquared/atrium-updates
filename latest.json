@@ -1,5 +1,5 @@
 {
-  "version": "1.75.2",
+  "version": "1.75.3",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Window see-through slider in Room Control; the Start with Windows switch works"
+  "notes": "Smooth see-through slider that previews on your windows as you drag"
 }
