@@ -1,5 +1,5 @@
 {
-  "version": "1.75.1",
+  "version": "1.75.2",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Better records of when and why DeskTrium closes"
+  "notes": "Window see-through slider in Room Control; the Start with Windows switch works"
 }
