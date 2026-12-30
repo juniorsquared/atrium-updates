@@ -1,5 +1,5 @@
 {
-  "version": "1.75.0",
+  "version": "1.75.1",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Slimmer floating app shelves in every room"
+  "notes": "Better records of when and why DeskTrium closes"
 }
