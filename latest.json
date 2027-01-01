@@ -1,5 +1,5 @@
 {
-  "version": "1.75.6",
+  "version": "1.76.0",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Head tracking follows where you sit; Recenter in the tray"
+  "notes": "Hand gestures: point and pinch to grab windows off the walls; hover lifts a window, letting go brings it to the front"
 }
