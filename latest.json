@@ -1,5 +1,5 @@
 {
-  "version": "1.76.0",
+  "version": "1.76.1",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Hand gestures: point and pinch to grab windows off the walls; hover lifts a window, letting go brings it to the front"
+  "notes": "Hand gestures recognise pointing at the screen"
 }
