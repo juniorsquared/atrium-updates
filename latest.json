@@ -1,5 +1,5 @@
 {
-  "version": "1.75.3",
+  "version": "1.75.4",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Smooth see-through slider that previews on your windows as you drag"
+  "notes": "Windows on the walls come back after a monitor is plugged in or unplugged"
 }
