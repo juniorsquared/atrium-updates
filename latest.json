@@ -1,5 +1,5 @@
 {
-  "version": "1.75.5",
+  "version": "1.75.6",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Steadier webcam head tracking"
+  "notes": "Head tracking follows where you sit; Recenter in the tray"
 }
