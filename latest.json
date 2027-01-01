@@ -1,5 +1,5 @@
 {
-  "version": "1.76.1",
+  "version": "1.76.2",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Hand gestures recognise pointing at the screen"
+  "notes": "Camera features paused for now; smaller download"
 }
