@@ -1,5 +1,5 @@
 {
-  "version": "1.77.0",
+  "version": "1.77.1",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "DeskTrium now speaks 9 languages: pick yours at first start or in Room Control > Room"
+  "notes": "The language picker and welcome tour can no longer hide behind your windows"
 }
