@@ -1,5 +1,5 @@
 {
-  "version": "1.76.3",
+  "version": "1.77.0",
   "zip": "dist/Desktop3DRoom.zip",
-  "notes": "Browser link previews no longer show over the room"
+  "notes": "DeskTrium now speaks 9 languages: pick yours at first start or in Room Control > Room"
 }
